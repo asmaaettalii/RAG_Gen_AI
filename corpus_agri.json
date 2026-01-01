@@ -1,0 +1,110 @@
+[
+    {
+        "id": "apple_apple_scab",
+        "plante": "Apple",
+        "maladie": "Apple Scab",
+        "content": "La tavelure du pommier est causée par le champignon Venturia inaequalis et affecte les feuilles, fruits et jeunes pousses. Les sols bien drainés et légèrement acides réduisent l’intensité de l’infection. Les feuilles présentent des taches brun foncé qui peuvent déformer la croissance. La prévention repose sur la taille régulière, la suppression des résidus infectés, l'utilisation de variétés résistantes et l'application de fongicides adaptés."
+    },
+    {
+        "id": "apple_black_rot",
+        "plante": "Apple",
+        "maladie": "Black Rot",
+        "content": "La pourriture noire du pommier est causée par le champignon Botryosphaeria obtusa. Elle attaque les fruits et les feuilles, provoquant des taches noires et des déformations. Les sols fertiles mais humides favorisent la propagation. La prévention inclut l’élimination des fruits et branches infectés, la taille régulière et la rotation des cultures. Des traitements fongicides peuvent être appliqués en période humide."
+    },
+    {
+        "id": "apple_cedar_apple_rust",
+        "plante": "Apple",
+        "maladie": "Cedar Apple Rust",
+        "content": "La rouille cèdre-pommier est causée par Gymnosporangium juniperi-virginianae et nécessite la présence d’un cyprès pour compléter son cycle. Les feuilles et fruits du pommier présentent des taches jaunes puis oranges avec un duvet. Les sols bien drainés et l’aération des plants limitent l’infection. La prévention repose sur l’éloignement des cyprès, la taille et l’usage de fongicides préventifs."
+    },
+    {
+        "id": "apple_healthy",
+        "plante": "Apple",
+        "maladie": "Sain",
+        "content": "Un pommier sain présente des feuilles vertes et robustes, des fruits bien formés et une croissance régulière. Les sols fertiles et bien drainés, l’irrigation modérée et l’espacement correct des plants favorisent la santé des arbres. La surveillance régulière permet de détecter précocement toute infection éventuelle."
+    },
+    {
+        "id": "blueberry_healthy",
+        "plante": "Blueberry",
+        "maladie": "Sain",
+        "content": "Un plant de myrtille sain a des feuilles vert foncé et des fruits réguliers. Les sols acides et bien drainés sont essentiels. La prévention inclut la fertilisation adaptée, la taille régulière et l’élimination des feuilles mortes pour éviter les infections."
+    },
+    {
+        "id": "cherry_powdery_mildew",
+        "plante": "Cherry",
+        "maladie": "Powdery Mildew",
+        "content": "Le mildiou poudreux de la cerise est causé par Podosphaera clandestina. Il se manifeste par un feutrage blanc sur les feuilles et fruits. Les sols légers et bien drainés limitent l’infection. La prévention inclut l’utilisation de variétés résistantes, l’espacement des plants et des traitements fongicides préventifs."
+    },
+    {
+        "id": "cherry_healthy",
+        "plante": "Cherry",
+        "maladie": "Sain",
+        "content": "Un cerisier sain présente des feuilles vertes et des fruits réguliers. Les sols fertiles, drainés et légèrement acides sont idéaux. La prévention repose sur la taille régulière et la surveillance des maladies."
+    },
+    {
+        "id": "corn_cercospora_leaf_spot",
+        "plante": "Corn",
+        "maladie": "Cercospora Leaf Spot",
+        "content": "La tache grise du maïs, causée par Cercospora zeae-maydis, provoque des taches circulaires gris-brun sur les feuilles. Les sols riches mais bien drainés réduisent l’impact. La prévention inclut la rotation des cultures, l’élimination des résidus infectés et l’usage de fongicides appropriés."
+    },
+    {
+        "id": "corn_common_rust",
+        "plante": "Corn",
+        "maladie": "Common Rust",
+        "content": "La rouille commune du maïs, causée par Puccinia sorghi, produit des pustules rouges sur les feuilles. Les sols légers et fertiles limitent la propagation. La prévention repose sur la rotation des cultures, l’usage de variétés résistantes et l’application de fongicides en période humide."
+    },
+    {
+        "id": "corn_northern_leaf_blight",
+        "plante": "Corn",
+        "maladie": "Northern Leaf Blight",
+        "content": "La brûlure nordique des feuilles du maïs, causée par Exserohilum turcicum, provoque des lésions gris-vert allongées sur les feuilles. Les sols drainés et fertiles réduisent la sévérité. La prévention inclut l’élimination des résidus infectés, la rotation des cultures et l’usage de variétés résistantes."
+    },
+    {
+        "id": "corn_healthy",
+        "plante": "Corn",
+        "maladie": "Sain",
+        "content": "Un plant de maïs sain a des feuilles vertes et un épi bien formé. Les sols fertiles, bien drainés et l’espacement correct des plants favorisent une croissance optimale et limitent les risques d’infections."
+    },
+    {
+        "id": "grape_black_rot",
+        "plante": "Grape",
+        "maladie": "Black Rot",
+        "content": "La pourriture noire de la vigne, causée par Guignardia bidwellii, affecte les feuilles, grappes et rameaux. Les sols fertiles et drainés limitent l’infection. Les feuilles présentent des taches brunes avec des bords noirs, les fruits se dessèchent et deviennent noires. La prévention inclut l’élimination des raisins infectés, la taille et l’utilisation de fongicides appropriés."
+    },
+    {
+        "id": "grape_esca",
+        "plante": "Grape",
+        "maladie": "Esca (Black Measles)",
+        "content": "L’esca est une maladie fongique complexe provoquant des taches noires sur les grappes et un dépérissement du bois. Les sols bien drainés et les pratiques culturales adaptées réduisent l’incidence. La prévention inclut la taille sanitaire, l’élimination des bois infectés et la surveillance régulière."
+    },
+    {
+        "id": "grape_leaf_blight",
+        "plante": "Grape",
+        "maladie": "Leaf Blight",
+        "content": "La brûlure des feuilles de vigne, causée par Isariopsis spp., entraîne des taches brunâtres et la chute précoce des feuilles. Les sols fertiles et drainés limitent la sévérité. La prévention repose sur l’élimination des feuilles infectées et l’usage de fongicides adaptés."
+    },
+    {
+        "id": "grape_healthy",
+        "plante": "Grape",
+        "maladie": "Sain",
+        "content": "Une vigne saine a des feuilles vertes et des grappes régulières. Les sols fertiles, drainés et les pratiques culturales adaptées favorisent la santé des plants."
+    },
+    {
+        "id": "orange_haunglongbing",
+        "plante": "Orange",
+        "maladie": "Haunglongbing (Citrus greening)",
+        "content": "Le greening des agrumes, causé par Candidatus Liberibacter spp., provoque un jaunissement asymétrique des feuilles et des fruits déformés. Les sols bien drainés et riches réduisent le stress des arbres. La prévention inclut l’élimination des arbres infectés, la lutte contre les psylles vecteurs et l’application de fertilisation adaptée."
+    },
+    {
+        "id": "peach_bacterial_spot",
+        "plante": "Peach",
+        "maladie": "Bacterial Spot",
+        "content": "La tache bactérienne de la pêche, causée par Xanthomonas campestris pv. pruni, affecte feuilles, fruits et rameaux, provoquant des taches sombres et la chute précoce des feuilles. Les sols fertiles et bien drainés limitent la propagation. La prévention repose sur la suppression des fruits infectés, l’utilisation de variétés résistantes et des traitements bactéricides."
+    },
+    {
+        "id": "peach_healthy",
+        "plante": "Peach",
+        "maladie": "Sain",
+        "content": "Un pêcher sain présente des feuilles vertes et des fruits réguliers. Les sols fertiles et drainés, un bon espacement et une taille appropriée favorisent la santé de l’arbre et limitent les maladies."
+    }
+]
